@@ -1,0 +1,30 @@
+[
+  {
+    "ref_id": "EXT-BASEL-LCR-01",
+    "source": "BCBS / RBI Liquidity Coverage Ratio (LCR) Standard",
+    "title": "Basel III Liquidity Coverage Ratio (LCR) Minimum Requirement",
+    "content": "Under the Basel III Liquidity Coverage Ratio (LCR) framework implemented by RBI, scheduled commercial banks must maintain a minimum LCR of 100% on an ongoing basis. LCR is defined as the stock of unencumbered High-Quality Liquid Assets (HQLA) divided by total net cash outflows over a 30-calendar-day stress period.",
+    "url": "https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx"
+  },
+  {
+    "ref_id": "EXT-SEBI-LODR-30",
+    "source": "SEBI (LODR) Regulations Cross-Reference",
+    "title": "Regulation 30 Material Event Disclosure Timelines",
+    "content": "Under Regulation 30 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, listed entities must disclose board-approved material decisions within 30 minutes of closure of the board meeting, internal material events within 12 hours, and external events within 24 hours.",
+    "url": "https://www.sebi.gov.in/"
+  },
+  {
+    "ref_id": "EXT-RBI-DIGITAL-LENDING",
+    "source": "RBI Digital Lending Directions Cross-Reference",
+    "title": "Direct Disbursal and Key Fact Statement (KFS) Mandate",
+    "content": "RBI Digital Lending Directions mandate that all loan disbursals and repayments occur directly between the borrower's bank account and the Regulated Entity (RE) without any Lending Service Provider (LSP) pass-through pool account. A standardized Key Fact Statement (KFS) stating the Annual Percentage Rate (APR) must be provided prior to loan contract execution.",
+    "url": "https://www.rbi.org.in/"
+  },
+  {
+    "ref_id": "EXT-NBFC-SBR-LAYERS",
+    "source": "RBI Scale Based Regulation (SBR) Reference",
+    "title": "Four-Layer Regulatory Structure for NBFCs",
+    "content": "RBI Scale Based Regulation (SBR) categorizes Non-Banking Financial Companies into four layers: Base Layer (NBFC-BL, asset size below Rs 1,000 crore), Middle Layer (NBFC-ML, asset size Rs 1,000 crore and above and deposit-taking NBFCs), Upper Layer (NBFC-UL, specifically identified systemically important NBFCs), and Top Layer (NBFC-TL, empty unless systemic risk escalates).",
+    "url": "https://www.rbi.org.in/"
+  }
+]

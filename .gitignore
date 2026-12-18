@@ -1,0 +1,26 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Environment Secrets
+.env
+
+# Generated Vector Index & SQLite DB (rebuilt automatically on startup from data/raw/)
+data/finrag.db
+data/embedder.pkl
+data/raw/uploads/
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

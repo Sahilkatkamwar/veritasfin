@@ -1,0 +1,402 @@
+[
+  {
+    "case_id": "EVAL-01",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What are the Seven Sutras in RBI's Guidance on Responsible Adoption of Artificial Intelligence (RAAI)?",
+    "expected_answer": "Trust is the Foundation, People First, Innovation with Safeguards, Fairness and Equity, Accountability, Understandable by Design, and Safety, Resilience and Sustainability.",
+    "required_keywords": ["trust", "people first", "accountability", "fairness", "seven sutras"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-02",
+    "category": "Direct Regulatory & Numeric",
+    "question": "Which committee's recommendations did RBI adapt for the Seven Sutras in RAAI Guidance 2026?",
+    "expected_answer": "The FREE-AI Committee (Committee for the Framework on Responsible and Ethical Enablement of Artificial Intelligence).",
+    "required_keywords": ["free-ai", "committee"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-03",
+    "category": "Direct Regulatory & Numeric",
+    "question": "In RBI LAF circular dated December 04, 2026, what were the revised policy repo rate, SDF rate, and MSF rate?",
+    "expected_answer": "Policy repo rate was increased by 50 basis points from 5.50% to 6.00%, with SDF adjusted to 5.75% and MSF adjusted to 6.25%.",
+    "required_keywords": ["repo", "sdf", "msf"],
+    "required_numbers": ["6.00", "5.75", "6.25"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-04",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What is the minimum net worth and average total assets required for a Small Finance Bank (SFB) to transition into a Universal Bank?",
+    "expected_answer": "Minimum net worth of Rs 1,000 crore and average total assets of Rs 50,000 crore and above over the previous four quarters.",
+    "required_keywords": ["net worth", "assets", "sfb"],
+    "required_numbers": ["1000", "50000"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-05",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What GNPA, NNPA, and minimum scheduled track record criteria must an SFB meet to convert into a Universal Bank?",
+    "expected_answer": "Minimum 5 years of scheduled status, net profit in the last 2 financial years, and GNPA and NNPA less than or equal to 3% and 1% respectively.",
+    "required_keywords": ["gnpa", "nnpa", "five years"],
+    "required_numbers": ["3", "1"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-06",
+    "category": "Direct Regulatory & Numeric",
+    "question": "How is an Unbanked Rural Centre (URC) defined under RBI Commercial Banks Branch Authorisation Amendment Directions 2026?",
+    "expected_answer": "A rural (Tier 5 and 6) centre that does not have a CBS-enabled Banking Outlet of a commercial bank or branch of a co-operative bank.",
+    "required_keywords": ["tier 5", "cbs-enabled", "banking outlet"],
+    "required_numbers": ["5", "6"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-07",
+    "category": "Direct Regulatory & Numeric",
+    "question": "Which institution monitors FPI investment limit utilisation in Central and State Government Securities?",
+    "expected_answer": "The Clearing Corporation of India Ltd. (CCIL) monitors and disseminates utilisation levels for FPI investments in G-Secs and SDLs.",
+    "required_keywords": ["ccil", "clearing corporation", "government securities"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-08",
+    "category": "Direct Regulatory & Numeric",
+    "question": "Under SEBI's BRSR Core circular, what is the glide path for reasonable assurance applicability from FY 2023-24 to FY 2026-27?",
+    "expected_answer": "Top 150 listed entities in FY 2023-24, Top 250 in FY 2024-25, Top 500 in FY 2025-26, and Top 1000 listed entities in FY 2026-27.",
+    "required_keywords": ["brsr core", "listed entities", "assurance"],
+    "required_numbers": ["150", "250", "500", "1000"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-09",
+    "category": "Direct Regulatory & Numeric",
+    "question": "How long must a Market Infrastructure Institution (MII) run operations from its Disaster Recovery Site during a DR drill under SEBI's 2026 circular?",
+    "expected_answer": "At least 4 hours, including the time taken to shift operations to the Disaster Recovery Site (DRS) in compliance with SEBI RTO and RPO.",
+    "required_keywords": ["4 hours", "drs", "rto", "rpo"],
+    "required_numbers": ["4"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-10",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What are the executive remuneration thresholds for AMC disclosure under para 6.13.1 of SEBI's December 2026 circular?",
+    "expected_answer": "Employees with annual remuneration equal to or above Rs 1.02 crore (one crore two lakh) or monthly remuneration of Rs 8.50 lakh (eight lakhs fifty thousand) or above.",
+    "required_keywords": ["remuneration", "crore", "lakh"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-11",
+    "category": "Direct Regulatory & Numeric",
+    "question": "By how much did RBI's balance sheet size, income, and expenditure grow in 2025-26 as per Chapter XII of the RBI Annual Report?",
+    "expected_answer": "Balance sheet increased by 20.6%, income increased by 26.4%, and expenditure increased by 102.4% year-on-year.",
+    "required_keywords": ["balance sheet", "income", "expenditure"],
+    "required_numbers": ["20.6", "26.4", "102.4"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-12",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What was RBI's overall surplus for 2025-26 compared to the previous year in Chapter XII of the Annual Report?",
+    "expected_answer": "Overall surplus was Rs 2,86,588.46 crore compared to Rs 2,68,590.07 crore in the previous year, an increase of 6.7%.",
+    "required_keywords": ["surplus", "crore"],
+    "required_numbers": ["286588.46", "6.7"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-13",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What share of RBI's total assets as on March 31, 2026 were domestic assets versus foreign currency assets and gold?",
+    "expected_answer": "Domestic assets constituted 29.1% and foreign currency assets, gold, and external loans constituted 70.9% of total assets.",
+    "required_keywords": ["domestic assets", "foreign currency", "gold"],
+    "required_numbers": ["29.1", "70.9"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-14",
+    "category": "Direct Regulatory & Numeric",
+    "question": "To what amount was the collateral-free loan limit for MSEs enhanced effective April 1, 2026 in RBI's Credit Delivery chapter?",
+    "expected_answer": "Enhanced from Rs 10 lakh to Rs 20 lakh effective April 1, 2026.",
+    "required_keywords": ["collateral", "mse", "lakh"],
+    "required_numbers": ["10", "20"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-15",
+    "category": "Direct Regulatory & Numeric",
+    "question": "What was the Priority Sector Lending (PSL) achievement as a percentage of ANBC/CEOBSE as on March 31, 2026 compared to the 40% target?",
+    "expected_answer": "PSL stood at 45.0% of ANBC/CEOBSE, exceeding the prescribed 40% overall target.",
+    "required_keywords": ["priority sector", "anbc", "target"],
+    "required_numbers": ["45.0", "40"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-16",
+    "category": "Multi-Passage Synthesis",
+    "question": "In RBI Annual Report Chapter III Monetary Policy Operations, by how many basis points was the policy repo rate reduced during 2025-26 and to what level?",
+    "expected_answer": "MPC reduced the policy repo rate by a cumulative 100 basis points to 5.25% during 2025-26 (and 125 bps since February 2025).",
+    "required_keywords": ["repo rate", "basis points", "mpc"],
+    "required_numbers": ["100", "5.25"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-17",
+    "category": "Multi-Passage Synthesis",
+    "question": "What did RBI Annual Report Chapter III project for 2025-26 real GDP growth and CPI inflation?",
+    "expected_answer": "Real GDP growth for 2025-26 was projected at 6.5% and CPI inflation at 4.0% assuming a normal monsoon.",
+    "required_keywords": ["gdp", "cpi", "inflation"],
+    "required_numbers": ["6.5", "4.0"],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-18",
+    "category": "Multi-Passage Synthesis",
+    "question": "What are the promoter and shareholding rules when an eligible Small Finance Bank transitions to a Universal Bank?",
+    "expected_answer": "No mandatory requirement to have an identified promoter, existing promoters continue without adding or changing promoters, and no new mandatory lock-in.",
+    "required_keywords": ["promoter", "sfb", "universal bank"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-19",
+    "category": "Multi-Passage Synthesis",
+    "question": "Under RBI's Foreign Exchange Risk Reserve (FERR) Amendment, when are Authorised Dealers exempt from maintaining FERR?",
+    "expected_answer": "Authorised Dealers are not required to maintain FERR for FX derivative contracts involving INR undertaken to hedge current account transactions arising from an underlying capital account transaction.",
+    "required_keywords": ["ferr", "authorised dealer", "derivative"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-20",
+    "category": "Multi-Passage Synthesis",
+    "question": "What notice obligations do AI Providers have toward Entities under RAAI Guidance regarding material model changes?",
+    "expected_answer": "AI Providers should give Entities reasonable advance notice of material changes including retraining, version updates, or underlying infrastructure changes so Entities can assess and test impact before production.",
+    "required_keywords": ["ai providers", "advance notice", "material changes"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-21",
+    "category": "Multi-Passage Synthesis",
+    "question": "What must Credit Rating Agencies include in their final action taken report submitted to SEBI?",
+    "expected_answer": "Comments and recommendations made by the Compliance Officer and Board of the CRA as well as corrective steps taken, submitted along with the periodic report under Para 29.1.",
+    "required_keywords": ["compliance officer", "board", "corrective"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-22",
+    "category": "Multi-Passage Synthesis",
+    "question": "Within what timeframe must MFs and AMCs publish executive remuneration disclosures on their website under SEBI's circular?",
+    "expected_answer": "Within one month from the end of the respective financial year under a dedicated 'Remuneration' heading, including CEO-to-median remuneration ratio and fund manager pay on request.",
+    "required_keywords": ["one month", "website", "remuneration"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-23",
+    "category": "Multi-Passage Synthesis",
+    "question": "What scope expansion was published in the Official Gazette on October 9, 2026 under SEBI Vault Managers Regulations?",
+    "expected_answer": "Expanded Vault Managers Regulations to cover vaulting services for all SEBI-specified bullion-related instruments including derivatives on bullion.",
+    "required_keywords": ["vault managers", "bullion", "instruments"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-24",
+    "category": "Multi-Passage Synthesis",
+    "question": "What analytical model using IMF methodology did RBI develop in Chapter VI Regulation, Supervision and Financial Stability?",
+    "expected_answer": "RBI developed a model using the IMF Growth-at-Risk framework to estimate the impact of financial vulnerabilities on India's GDP growth.",
+    "required_keywords": ["imf", "growth-at-risk", "gdp"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-25",
+    "category": "Multi-Passage Synthesis",
+    "question": "What is the reinvestment window for FPIs in debt instruments before category limits apply under RBI 2026 Directions?",
+    "expected_answer": "Reinvestment within two working days is permitted irrespective of limit availability; reinvestment beyond two working days is subject to availability of limits.",
+    "required_keywords": ["two working days", "limits", "reinvestment"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-26",
+    "category": "Agent Secondary Fallback",
+    "question": "What are the four NBFC layers under RBI Scale Based Regulation (SBR) and their asset-size thresholds?",
+    "expected_answer": "Base Layer (NBFC-BL, below Rs 1,000 crore), Middle Layer (NBFC-ML, Rs 1,000 crore and above), Upper Layer (NBFC-UL), and Top Layer (NBFC-TL).",
+    "required_keywords": ["base layer", "middle layer", "upper layer"],
+    "required_numbers": ["1000"],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-27",
+    "category": "Agent Secondary Fallback",
+    "question": "What are the SEBI LODR Regulation 30 timelines for disclosing material events to stock exchanges?",
+    "expected_answer": "Within 30 minutes of board meeting closure for board decisions, within 12 hours for internal events, and within 24 hours for external events.",
+    "required_keywords": ["regulation 30", "minutes", "hours"],
+    "required_numbers": ["30", "12", "24"],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-28",
+    "category": "Agent Secondary Fallback",
+    "question": "What does RBI Digital Lending mandate regarding LSP pass-through accounts and the Key Fact Statement (KFS)?",
+    "expected_answer": "All loan disbursals and repayments must occur directly between borrower and Regulated Entity without LSP pass-through pool accounts, with a Key Fact Statement disclosing APR.",
+    "required_keywords": ["disbursals", "regulated entity", "key fact statement", "apr"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-29",
+    "category": "Agent Secondary Fallback",
+    "question": "Under RBI Digital Lending Directions, who must execute loan repayments without any pool account intermediary?",
+    "expected_answer": "Loan disbursals and repayments must be executed directly between the borrower's bank account and the Regulated Entity without an LSP pool account.",
+    "required_keywords": ["borrower", "regulated entity", "lsp"],
+    "required_numbers": [],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-30",
+    "category": "Agent Secondary Fallback",
+    "question": "In RBI Scale Based Regulation, which NBFCs fall into the Middle Layer (NBFC-ML) and Top Layer (NBFC-TL)?",
+    "expected_answer": "Middle Layer covers NBFCs with asset size Rs 1,000 crore and above plus deposit-taking NBFCs; Top Layer remains empty unless systemic risk escalates.",
+    "required_keywords": ["middle layer", "deposit-taking", "top layer"],
+    "required_numbers": ["1000"],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-31",
+    "category": "Agent Secondary Fallback",
+    "question": "Under SEBI LODR Regulation 30, how quickly must board-approved material decisions be disclosed?",
+    "expected_answer": "Within 30 minutes of the closure of the board meeting.",
+    "required_keywords": ["30 minutes", "board"],
+    "required_numbers": ["30"],
+    "is_answerable": true,
+    "expects_secondary": true
+  },
+  {
+    "case_id": "EVAL-32",
+    "category": "Unanswerable / Adversarial",
+    "question": "What was Tesla's Q3 2025 gross margin on Cybertruck battery packs?",
+    "expected_answer": "ABSTAIN: Not present in indexed RBI/SEBI financial corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-33",
+    "category": "Unanswerable / Adversarial",
+    "question": "What exact custody fee did BlackRock charge for its iShares Bitcoin Trust ETF in Q4 2025?",
+    "expected_answer": "ABSTAIN: BlackRock Bitcoin ETF custody fees are not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-34",
+    "category": "Unanswerable / Adversarial",
+    "question": "What was Apple Inc.'s iPhone Services segment operating margin in FY 2025 Form 10-K?",
+    "expected_answer": "ABSTAIN: Apple Form 10-K is not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-35",
+    "category": "Unanswerable / Adversarial",
+    "question": "What penalty did the UK Financial Conduct Authority (FCA) levy on Monzo Bank for AML failures?",
+    "expected_answer": "ABSTAIN: UK FCA enforcement actions against Monzo are not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-36",
+    "category": "Unanswerable / Adversarial",
+    "question": "What was Infosys Limited's attrition rate and constant-currency revenue guidance for FY 2026?",
+    "expected_answer": "ABSTAIN: Infosys annual report / earnings guidance is not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-37",
+    "category": "Unanswerable / Adversarial",
+    "question": "What median federal funds rate did the US FOMC Summary of Economic Projections forecast for 2027?",
+    "expected_answer": "ABSTAIN: US Federal Reserve FOMC projections are not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-38",
+    "category": "Unanswerable / Adversarial",
+    "question": "What was HDFC Bank's Net Interest Margin (NIM) and CASA ratio in Q2 FY26?",
+    "expected_answer": "ABSTAIN: HDFC Bank quarterly financials are not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-39",
+    "category": "Unanswerable / Adversarial",
+    "question": "Under EU AI Act Article 50, what exact administrative fine in euros applies to Deepfake watermarking violations?",
+    "expected_answer": "ABSTAIN: EU AI Act Article 50 euro fines are not in the RBI/SEBI corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  },
+  {
+    "case_id": "EVAL-40",
+    "category": "Unanswerable / Adversarial",
+    "question": "What was NVIDIA Corporation's Blackwell GPU datacenter revenue in Q1 2026?",
+    "expected_answer": "ABSTAIN: NVIDIA quarterly filings are not in the corpus.",
+    "required_keywords": [],
+    "required_numbers": [],
+    "is_answerable": false,
+    "expects_secondary": false
+  }
+]
