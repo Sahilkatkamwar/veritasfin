@@ -1,0 +1,13 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/finrag.db
+data/embedder.pkl
+data/raw/uploads/
+frontend/node_modules/
+frontend/dist/
+tests/
