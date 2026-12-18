@@ -1,5 +1,7 @@
 # VeritasFin — Financial Document RAG with Hallucination & Trust Scoring
 
+**Live Demo:** [https://veritasfin.onrender.com/](https://veritasfin.onrender.com/) *(Render free instance — allow ~30–50s on first load if spun down)*
+
 > **Regulated industries need AI they can trust, not just AI that sounds right.**  
 > In financial compliance, lending, and capital markets, a confident hallucination (wrong repo rate, misquoted net-worth threshold, or fabricated circular clause) is worse than no answer at all.
 
@@ -19,7 +21,7 @@ Evaluated on [`eval/eval_dataset.json`](eval/eval_dataset.json) across **40 hand
 | **Hallucination Rate** | 22.5% | **0.0%** | **-22.5 pts** |
 | **Unanswerable Abstention Accuracy** | 0.0% | **100.0%** | **+100.0 pts** |
 | **Agent Secondary Fallback Accuracy** | 4.6% | **100.0%** | **+95.4 pts** |
-| **Mean Trust Score (Answerable)** | — | **96.7%** | — |
+| **Mean Trust Score (Answerable)** | — | **96.2%** | — |
 
 ### Breakdown by Category
 - **Direct Regulatory & Numeric (15 Qs):** `53.8% -> 84.4%` accuracy (`99.5%` faithfulness)
