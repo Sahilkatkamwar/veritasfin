@@ -1,6 +1,6 @@
 # VeritasFin — Financial Document RAG with Hallucination & Trust Scoring
 
-**Live Demo:** [https://veritasfin.onrender.com/](https://veritasfin.onrender.com/) *(Render free instance — allow ~30–50s on first load if spun down)*
+**Live Demo:** [https://veritasfin.onrender.com/](https://veritasfin-1.onrender.com/) *(Render free instance — allow ~30–50s on first load if spun down)*
 
 > **Regulated industries need AI they can trust, not just AI that sounds right.**  
 > In financial compliance, lending, and capital markets, a confident hallucination (wrong repo rate, misquoted net-worth threshold, or fabricated circular clause) is worse than no answer at all.
